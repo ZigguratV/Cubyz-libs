@@ -4,3 +4,5 @@ zig-cache
 .vscode
 zig-out.tar.gz
 zig-pkg/
+/MoltenVK
+/zig-x86_64-macos-0.16.0
